@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DASConfiguration NAME="Wonderware MQTT OI Server" DELIMITER=".">
+	<!--Version 2.1-->
+	<created/>
+	<user/>
+	<System NAME="SYSTEM" TYPE="SYSTEM">
+		<_ImageId>0</_ImageId>
+		<UpdateInterval>1000</UpdateInterval>
+		<SlowPollInterval>60000</SlowPollInterval>
+		<CaseSensitive>0</CaseSensitive>
+		<DefaultPokeMode>2</DefaultPokeMode>
+		<DefaultDelimiter>.</DefaultDelimiter>
+		<SimulationMode>0</SimulationMode>
+		<EnableSystemItems>1</EnableSystemItems>
+		<LinkTopicCache>0</LinkTopicCache>
+		<UniqueDeviceGroup>1</UniqueDeviceGroup>
+		<ProtocolTimerTick>50</ProtocolTimerTick>
+		<TransactionTimeout>60000</TransactionTimeout>
+		<LockConfigurationFile>0</LockConfigurationFile>
+		<SubscriptionTransactionRatio>2</SubscriptionTransactionRatio>
+		<TransactionsBacklog>0</TransactionsBacklog>
+		<MaximumQueuedTransactions>75</MaximumQueuedTransactions>
+		<MaximumQueuedUpdates>100</MaximumQueuedUpdates>
+		<DDESLTimerTick>50</DDESLTimerTick>
+		<MessageEnabled>1</MessageEnabled>
+		<PCSScopeName>MQTTProvider</PCSScopeName><PluginDDESLEnable>1</PluginDDESLEnable><PluginOPCEnable>1</PluginOPCEnable><PluginPCSEnable>1</PluginPCSEnable><ReadOnly>0</ReadOnly></System>
+	<DeviceNode NAME="Publisher" TYPE="MQTT_PUBLISHER" DELIMITER="."><_ImageId>1</_ImageId><MessageEnabled>1</MessageEnabled><NetworkAddress>localhost</NetworkAddress><Port>1883</Port><TLSEnabled>0</TLSEnabled><MaxQueSize>0</MaxQueSize><HierarchyID>{9FBDD329-FBB2-4614-9923-680D44014D22}</HierarchyID><TLSVersion></TLSVersion><CAPath></CAPath><ClientAuth>0</ClientAuth><ClientCert></ClientCert><ClientKey></ClientKey><PassphraseName></PassphraseName><PasswordEnabled>0</PasswordEnabled><UserName></UserName><SNFEnable>0</SNFEnable><SNFMaxDuration>-1</SNFMaxDuration><SNFMaxDiskSize>-1</SNFMaxDiskSize><SNFWrapMode>0</SNFWrapMode><PersistSession>1</PersistSession><DeviceGroup NAME="Publisher_$DIAG$" TYPE="" UPDATEINTERVAL="1000"/></DeviceNode></DASConfiguration>

@@ -1,0 +1,43 @@
+<DASConfiguration>
+	<System NAME="SYSTEM" TYPE="SYSTEM">
+		<_ImageId>0</_ImageId>
+		<UpdateInterval>1000</UpdateInterval>
+		<SlowPollInterval>60000</SlowPollInterval>
+		<CaseSensitive>0</CaseSensitive>
+		<DefaultPokeMode>2</DefaultPokeMode>
+		<DefaultDelimiter>.</DefaultDelimiter>
+		<SimulationMode>0</SimulationMode>
+		<EnableSystemItems>1</EnableSystemItems>
+		<LinkTopicCache>0</LinkTopicCache>
+		<UniqueDeviceGroup>1</UniqueDeviceGroup>
+		<ProtocolTimerTick>50</ProtocolTimerTick>
+		<TransactionTimeout>60000</TransactionTimeout>
+		<SubscriptionTransactionRatio>2</SubscriptionTransactionRatio>
+		<TransactionsBacklog>0</TransactionsBacklog>
+		<MaximumQueuedTransactions>75</MaximumQueuedTransactions>
+		<MaximumQueuedUpdates>10</MaximumQueuedUpdates>
+		<DDESLTimerTick>50</DDESLTimerTick>
+		<MessageEnabled>1</MessageEnabled>
+		<PCSScopeName>OPCUAProvider</PCSScopeName><PluginDDESLEnable>1</PluginDDESLEnable><PluginOPCEnable>1</PluginOPCEnable><PluginPCSEnable>1</PluginPCSEnable><ReadOnly>0</ReadOnly></System>
+	<DeviceNode NAME="OPCUA" TYPE="OPCUA" DELIMITER=".">
+		<_ImageId>4</_ImageId>
+		<MessageEnabled>1</MessageEnabled>
+		<ServerNode>localhost</ServerNode>
+		<OPCUAServerEndpoint>opc.tcp://proveit.virtualfactory.online:4840</OPCUAServerEndpoint>
+		<OPCUAFileName>3C768EEE-8180-4078-A1DA-23F5D900DD57.config</OPCUAFileName>
+		<DataTypeSuffix>0</DataTypeSuffix>
+		<AnonymousUser>0</AnonymousUser>
+		<UserName>aveva</UserName>
+		<PasswordName>{DC99ADD2-3FEF-4EBD-A088-A3D899C23C79}</PasswordName>
+		<ReconnectPeriod>30000</ReconnectPeriod>
+		<BrowseEnabled>0</BrowseEnabled>
+		<DeviceNode NAME="DeviceGroup" TYPE="OPCUAGroup" DELIMITER=".">
+			<_ImageId>0</_ImageId>
+			<MessageEnabled>1</MessageEnabled>
+			<UpdateRate>1000</UpdateRate>
+			<ReadOnly>0</ReadOnly>
+			<MaxQueSize>100</MaxQueSize>
+			<DeviceGroup NAME="OPCUA_DeviceGroup" TYPE="" UPDATEINTERVAL="1000"/>
+		</DeviceNode>
+		<CreateNewSessionOnReconnect>0</CreateNewSessionOnReconnect><ItemRetryAttempts>-1</ItemRetryAttempts><ItemRetryPeriod>1</ItemRetryPeriod></DeviceNode>
+</DASConfiguration>
